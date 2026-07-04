@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+/------/
+a{
+    text-decoration: none;
+}
+ul, ol{
+    list-style-type: none;
+}
+.menu img{width: 200px;
+height: 70PX;}
+input{
+    width: 700px;
+    height: 60px;
+    justify-content: center;
+}
+.container{
+    width: 1320px;
+    margin: 0 auto;
+    align-items: center;
+}
+    .headerpart{
+        padding: 50 px 0;
+    background-color: rgb(33, 24, 24);
+}
+.menu{
+    background: rgb(236, 85, 4);
+    height: 100px;
+}
+.menu ul{
+     display: flex;
+justify-content: center;
+column-gap: 25px;
+}
+.menu ul li a{
+    color: aliceblue;
+    font-size:20px ;
+    justify-content: end;
+    transition: 0.5s;
+
+}
+.menu ul li a:hover{
+    color: brown;
+}
+.banner img{
+    width: 90%;
+    height: 350px;
+    margin: 0 auto;
+    border-radius: 5%;
+    display: block;
+}
+.banner .sale {width: 90%;
+height: 150px;
+display: block;
+margin: 0 auto;}
